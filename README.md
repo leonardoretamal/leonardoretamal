@@ -35,7 +35,7 @@ He trabajado en equipos pequeños y distribuidos, con clientes en Chile, Alemani
 | Proyecto | Qué es | Stack |
 |---|---|---|
 | **[Lingua](https://github.com/leonardoretamal/lingua)** · [demo](https://lingua-learn-lang.vercel.app) | Aprender idiomas con IA, empezando por coreano: lecciones, repaso espaciado, corrección de textos y conversación por voz | Next.js · Supabase · PWA |
-| **[aprender-tricking](https://github.com/leonardoretamal/tricking-monorepo)** | Sitio multilingüe sobre tricking con catálogo de trucos y grafo 3D interactivo | Next.js · TypeScript · three.js · i18n |
+| **[aprender-tricking](https://github.com/leonardoretamal/tricking-monorepo)** · [demo](https://aprender-tricking.leonardo-retamal-morales.workers.dev/es)  | Sitio multilingüe sobre tricking con catálogo de trucos y grafo 3D interactivo | Next.js · TypeScript · three.js · i18n |
 | **[Trickdex](https://github.com/leonardoretamal/Trickdex)** | Explorar trucos por nivel, con prerrequisitos, variaciones y progreso local | Next.js · TypeScript |
 | **[CalenBook](https://github.com/leonardoretamal/CalenBook)** | Gestión de reservas: agenda flexible, calendario interactivo y sincronización con Google Calendar | Next.js · Supabase · FullCalendar |
 
